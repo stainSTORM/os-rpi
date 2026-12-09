@@ -1,4 +1,4 @@
-type: version
+type: pseudoversion
 tag: v26.1.0-beta.0
-timestamp: "20261207181251"
-commit: f92bf2e77ea555dc4b0ba6d884206e4f059580cc
+timestamp: "20261208191337"
+commit: 57d78ff32c485649e8139e2fe570480844cebcbe
